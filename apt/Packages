@@ -1,14 +1,14 @@
 Package: fastfetch
-Version: 2.73.1
+Version: 2.74.0
 Architecture: amd64
 Maintainer: Carter Li <zhangsongcui@live.cn>
-Installed-Size: 4623
+Installed-Size: 4671
 Depends: libc6 (>= 2.35)
 Filename: ./fastfetch.deb
-Size: 1539716
-MD5sum: e5e289ea77e4b3948a898ea8c2ef4a6a
-SHA1: f3b98115229c5f8b84045c66b54658ef4430cd8d
-SHA256: 2654351546c3a3ecb81f8ace541d797a35c88aa350b69649108d83ab07c2cc39
+Size: 1565376
+MD5sum: ee8a38ff5a5d8a11ba8a2ce7748f6e5b
+SHA1: 735329970aafdb277af50a84fb41412e9348f22a
+SHA256: 7119da62107dff163d4856ade1a3dc084cc36c183656f6903f4c4560f9421c9a
 Section: utils
 Priority: optional
 Homepage: https://github.com/fastfetch-cli/fastfetch
